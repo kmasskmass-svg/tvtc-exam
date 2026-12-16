@@ -49,11 +49,11 @@ nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid
 .dots{position:absolute;inset:0 50% 0 0;width:50%;height:100%;opacity:.5}
 @media(max-width:760px){.hero .in{grid-template-columns:minmax(0,1fr);gap:26px}.dots{inset:auto 0 0 0;width:100%;height:330px}}
 </style>
-<nav aria-label="أقسام الصفحة"><div><a href="#out">المخرجات</a><a href="#why">المزايا</a><a href="#need">المتطلبات</a><a href="#install">التنصيب</a><a href="#data">ما توفره أنت</a><a href="#use">الاستخدام</a><a href="#pick">المظاريف وحدها</a><a href="#print">الطباعة</a><a href="#others">مع غير Claude</a><a href="#faq">أسئلة شائعة</a></div></nav>
+<nav aria-label="أقسام الصفحة"><div><a href="#out">المخرجات</a><a href="#why">المزايا</a><a href="#need">المتطلبات</a><a href="#install">التنصيب</a><a href="#data">ما توفره أنت</a><a href="#use">الاستخدام</a><a href="#sched">رفع الجدول</a><a href="#pick">المظاريف وحدها</a><a href="#print">الطباعة</a><a href="#others">مع غير Claude</a><a href="#faq">أسئلة شائعة</a></div></nav>
 <header class="band rose hero">
 <svg class="dots" aria-hidden="true"><defs><pattern id="b" width="74" height="74" patternUnits="userSpaceOnUse"><circle cx="37" cy="37" r="24" fill="none" stroke="var(--red)" stroke-opacity=".32" stroke-width="2"/></pattern></defs><rect width="100%" height="100%" fill="url(#b)"/></svg>
 <div class="in"><div><h1>ملف اختبارك النهائي كاملًا من رسالة واحدة</h1>
-<p class="lead">مهارة تُضاف إلى Claude، فترسل إليه بيانات الاختبار وأسئلته، أو الحقيبة التدريبية ليضع منها الأسئلة، ويعيد إليك المظاريف والغلاف والأسئلة ونموذج التظليل ومفتاح الإجابة، ملفات PDF جاهزة للطباعة. أُعدّت لمدربي الكليات التقنية.</p>
+<p class="lead">مهارة تُضاف إلى Claude، فترسل إليه بيانات الاختبار وأسئلته، أو جدول الاختبارات والحقيبة التدريبية ليستخرجها منهما، ويعيد إليك المظاريف والغلاف والأسئلة ونموذج التظليل ومفتاح الإجابة، ملفات PDF جاهزة للطباعة. أُعدّت لمدربي الكليات التقنية.</p>
 <div class="act"><a class="btn f" href="tvtc-final-exam.zip" download>حمّل المهارة</a><a class="btn" href="#install">طريقة التنصيب</a></div>
 <p class="small">أداة غير رسمية من إعداد مدرب، ولا تمثل المؤسسة العامة للتدريب التقني والمهني. جميع الصور هنا من مخرجاتها الفعلية ببيانات تجريبية.</p></div>
 <div class="fan"><img class="paper" src="img/env1.webp" width="909" height="1286" alt="ظرف شعبة فيه رقم المبنى والقاعة وعدد الطلاب"><img class="paper" src="img/key.webp" width="909" height="1286" alt="مفتاح إجابة مظلل"><img class="paper" src="img/cover.webp" width="909" height="1286" alt="غلاف الاختبار النهائي"></div></div></header>
@@ -89,6 +89,7 @@ dialog{border:0;padding:0;background:#fff;max-width:min(94vw,820px);max-height:9
 <div class="opt"><b>خيارات طويلة: كل خيار في سطر</b><div><span>أ) تساوي مجموع الأرصدة المدينة والدائنة</span><span>ب) كفاية رأس المال في آخر الفترة</span></div></div></article>
 <article><h3>تنبهك قبل أن تطبع</h3><p>تفحص البيانات وتذكر لك الخلل، ولا تغيّر شيئًا من عندها. هذه أمثلة لما تنبه إليه:</p>
 <ul class="alert"><li>التاريخ المكتوب لا يوافق اليوم في تقويم أم القرى.</li><li>القاعة نفسها لشعبتين في فترة واحدة، ومجموع طلابهما ٤٤.</li><li>الدرجة ٤٠ لا تنقسم بالتساوي على ٣٥ سؤالًا.</li><li>الإجابات الصحيحة متركزة في حرف واحد.</li><li>سؤال في البنك يناقض مفتاحُه شرحَه.</li></ul></article>
+<article style="grid-column:1/-1"><h3>تملأ المظاريف من جدول الاختبارات</h3><p>ترفع الجدول صورةً أو ملفًّا، فتستخرج شعبك وقاعاتها وتواريخها وفتراتها، وتسألك عن الناقص فقط.</p><p style="margin:0"><a href="#sched">شاهد المثال من الجدول إلى الظرف</a></p></article>
 <article><h3>تضع الأسئلة من الحقيبة أو الكتاب</h3><p>ترفع المادة كاملة وتحدد الوحدات والعدد والصعوبة، فتضع الأسئلة منها وحدها، ومع كل سؤال رقم صفحته لتراجعه.</p><p style="margin:0"><a href="#book">شاهد الطريقة وجدول المراجعة</a></p></article>
 <article><h3>تُخرج المظاريف وحدها</h3><p>إن كانت الأسئلة جاهزة عندك فاطلب المظاريف فقط، ظرفًا لكل شعبة والظرف العام، بمجاميع الأوراق محسوبة.</p><p style="margin:0"><a href="#pick">شاهد المظاريف ورسالتها</a></p></article>
 <article><h3>تختار من بنك أسئلتك بتوازن</h3><p>توزع الأسئلة على الوحدات بحسب حجمها، وتخلط الخيارات، وتوازن حروف الإجابات. ولك أن تحدد أسئلة بأرقامها أو تستبعد غيرها.</p>
@@ -140,7 +141,8 @@ dialog{border:0;padding:0;background:#fff;max-width:min(94vw,820px);max-height:9
 <div class="ann"><div class="env" id="env"><img class="paper" src="img/env1.webp" width="909" height="1286" alt="ظرف شعبة مرقمة عليه مواضع البيانات"></div><dl class="fl" id="fl"></dl></div>
 <div class="two"><div><h3>ومعها الأسئلة أو مصدرها</h3><ul><li>أسئلة جاهزة، أو رابط بنكك، أو الحقيبة التدريبية أو الكتاب كاملًا لتُوضع منه الأسئلة.</li><li>اختيار من متعدد: من خيارين إلى أربعة، ومعها الإجابة الصحيحة.</li><li>صح أو خطأ، ومعها الإجابة.</li><li>الحد الأقصى ٧٥ سؤالًا في الاختبار.</li><li>إن لم ترسل الإجابات حلّها Claude ونبهك إلى أنها من حلّه، فراجعها قبل الاعتماد.</li></ul></div>
 <div><h3>محفوظ مسبقًا، فغيّره إن اختلف</h3><ul><li>زمن الاختبار: ساعة ونصف.</li><li>الدرجة: ٤٠.</li><li>الأوراق الإضافية: ثلاث لكل شعبة.</li><li>نوع الاختبار: النهائي.</li><li>الكلية والقسم والتخصص واسم المدرب، بعد أن تحفظها أول مرة.</li></ul></div></div>
-<p style="margin-top:26px">ولا تخمّن المهارة قاعة ولا عددًا ولا تاريخًا. ما نقص تسألك عنه كله مرة واحدة.</p></div></section>
+<p style="margin-top:26px"><strong>ولك أن ترفع جدول الاختبارات بدل كتابة هذه البيانات</strong>، فتُستخرج منه ولا تكتب إلا الناقص. <a href="#sched">انظر كيف</a>.</p>
+<p style="margin-top:10px">ولا تخمّن المهارة قاعة ولا عددًا ولا تاريخًا. ما نقص تسألك عنه كله مرة واحدة.</p></div></section>
 
 <style>
 .use{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:30px;margin-top:34px;align-items:start}pre{margin:0;background:var(--card);border:1px solid var(--line);padding:18px;font:400 15.5px/1.95 'IBM Plex Sans Arabic',Tahoma,sans-serif;white-space:pre-wrap;overflow-wrap:anywhere}pre.ltr{direction:ltr;text-align:left;font:14px/1.7 ui-monospace,Consolas,monospace}.cp{margin:0 0 12px;min-height:44px;padding:4px 20px}
@@ -193,13 +195,33 @@ summary{cursor:pointer;font-weight:700;padding:14px 0;min-height:44px}
 <h3 style="margin-top:44px">طلبات أخرى تصلح لها</h3><p class="small">اضغط العبارة لنسخها.</p><div class="say" id="say"></div></div></section>
 
 <style>
+.sg{list-style:none;margin:34px 0 0;padding:0;display:grid;gap:46px}.sg h3{font-size:22px;margin-bottom:4px}.sg .paper{margin-top:16px;width:100%;cursor:zoom-in}.sg figure{margin:0}
+.ex{overflow-x:auto;margin-top:16px;background:var(--card)}.ex table{width:100%;border-collapse:collapse;font-size:16px}.ex th,.ex td{padding:10px 12px;text-align:start;border-bottom:1px solid var(--line);white-space:nowrap}.ex .no{color:var(--red);font-weight:700;outline:1.5px dashed var(--red);outline-offset:-5px;padding-inline:16px}
+.rep{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:34px;align-items:center}.rep .ui{margin-top:16px}.rep .pics{display:grid;grid-template-columns:1fr 1fr;gap:18px}.rep figcaption{text-align:center;font-weight:500;margin-top:10px;line-height:1.6}.rep .paper{margin-top:0}
+.src2{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px;margin-top:22px}.src2>div{background:var(--card);padding:22px}.src2 p{margin-top:6px}
+@media(max-width:760px){.sg li>figure{overflow-x:auto;padding-bottom:14px}.sg li>figure img{width:680px;max-width:none}.rep,.src2{grid-template-columns:minmax(0,1fr)}.ex table{font-size:14px}.ex th,.ex td{padding:8px 9px}}
+</style>
+<section class="band rose" id="sched"><div class="in"><h2>ارفع جدول الاختبارات، وأكمل الناقص فقط</h2><p class="lead">لا تكتب أرقام الشعب والقاعات والتواريخ بيدك. ارفع الجدول صورةً أو PDF أو Excel أو Word، فتأخذ المهارة منه ما يخصك، وتسألك عما لم تجده.</p>
+<ol class="sg">
+<li><h3>ترفع الجدول كما وصلك</h3><p>تبحث المهارة عن اسمك أو أرقام شعبك، وتترك صفوف غيرك. المظلل هنا صفوف المدرب (أ).</p><figure><img class="paper zoom" src="img/sched.webp" width="1400" height="513" alt="جدول اختبارات تجريبي لثلاثة مدربين، وصفوف المدرب أ مظللة"></figure></li>
+<li><h3>تعرض عليك ما وجدته وما ينقص</h3><p>تراجع القراءة قبل بناء أي ظرف. وما كان غير واضح في الصورة تكتب عنه ذلك ولا تخمّنه.</p><div class="ex" tabindex="0"><table><thead><tr><th>الرمز</th><th>الشعبة</th><th>اليوم والتاريخ</th><th>الفترة</th><th>القاعة</th><th>المبنى</th><th>الطلاب</th></tr></thead><tbody><tr><td>محسب ٢١١</td><td>١٠٠٢١</td><td>الاثنين ١٩/٧</td><td>الثانية</td><td>٣٠٥</td><td class="no">ناقص</td><td class="no">ناقص</td></tr><tr><td>محسب ١٠١</td><td>١٠٠٠١</td><td>الخميس ٢٢/٧</td><td>الأولى</td><td>٣٠١</td><td class="no">ناقص</td><td class="no">ناقص</td></tr><tr><td>محسب ١٠١</td><td>١٠٠٠٢</td><td>الخميس ٢٢/٧</td><td>الأولى</td><td>٣٠٢</td><td class="no">ناقص</td><td class="no">ناقص</td></tr><tr><td>محسب ١٠١</td><td>١٠٠٠٣</td><td>الخميس ٢٢/٧</td><td>الثانية</td><td>٣٠٣</td><td class="no">ناقص</td><td class="no">ناقص</td></tr></tbody></table></div></li>
+<li><div class="rep"><div><h3>تكمل الناقص برسالة واحدة، وتستلم المظاريف</h3><p>في الجدول مادتان، فيخرج لكل مادة ملف مظاريفها. والمادة التي تعددت شعبها يخرج معها ظرفها العام.</p><div class="ui"><div class="bub ai">ينقصني رقم المبنى وعدد الطلاب في كل شعبة.</div><div class="bub me">المبنى ١٥ للجميع. الطلاب: ١٠٠٢١ فيها ٢٢، و١٠٠٠١ فيها ٢٤، و١٠٠٠٢ فيها ٢٠، و١٠٠٠٣ فيها ١٨</div></div></div>
+<div class="pics"><figure><img class="paper zoom" src="img/env4.webp" width="909" height="1286" alt="ظرف شعبة محاسبة التكاليف"><figcaption>محاسبة التكاليف: ظرف واحد</figcaption></figure><figure><img class="paper zoom" src="img/general.webp" width="909" height="1286" alt="الظرف العام لمبادئ المحاسبة"><figcaption>مبادئ المحاسبة: ثلاثة أظرف وهذا الظرف العام</figcaption></figure></div></div></li></ol>
+<h3 style="margin-top:52px;font-size:24px">أي جدول ترفع؟</h3>
+<div class="src2"><div><h3>جدول الاختبارات</h3><p>هو الأفضل، ففيه اليوم والتاريخ والفترة والقاعة. ولا يُسأل عن شيء موجود فيه.</p></div><div><h3>الجدول التدريبي أو كشف الشعب</h3><p>تُؤخذ منه المواد وأرقام الشعب وعدد الطلاب فقط، لأن قاعة المحاضرة ويومها ليسا قاعة الاختبار ويومه.</p></div><div><h3>الاثنان معًا</h3><p>يكمل أحدهما الآخر برقم الشعبة، فيقل ما تُسأل عنه، وقد لا ينقص إلا رقم المبنى.</p></div></div>
+<div class="duo"><div><button class="btn cp" data-cp="msg5">انسخ رسالة الجدول</button><pre id="msg5">هذا جدول الاختبارات مرفق.
+استخرج منه شعبي، واسمي فيه: (اكتب اسمك كما في الجدول)
+اعرض عليّ ما وجدته وما ينقص، ثم جهّز المظاريف فقط.</pre></div><div><h3>حتى تكون القراءة صحيحة</h3><ul><li>ملف Excel أو PDF الأصلي أدق من صورة الشاشة.</li><li>إن صورته بالجوال فليكن الجدول كاملًا ومستويًا وواضح الأرقام، ومعه صف العناوين.</li><li>إن كان التاريخ ميلاديًّا حُوّل إلى الهجري، وطوبق مع اليوم.</li><li>راجع أرقام الشعب والقاعات في الجدول المعروض عليك قبل الموافقة.</li></ul></div></div>
+<p class="small" style="margin-top:24px">الجدول والأسماء تجريبية، والمظاريف أخرجتها المهارة من بياناته.</p></div></section>
+
+<style>
 .envs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;background:var(--rose);padding:28px;margin-top:30px}.envs figure{margin:0;text-align:center;font-weight:500}.envs img{margin-bottom:10px;cursor:zoom-in}
 .duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:34px;margin-top:30px}.duo ul{margin:10px 0 0;padding-inline-start:20px}
 .part{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px;margin-top:22px}.part article>.pic{background:var(--rose);height:270px;display:grid;place-items:center;overflow:hidden;margin-bottom:14px;padding:16px}.part .pic img{max-height:236px;width:auto;max-width:100%}.part q{display:block;quotes:none;background:var(--pale);padding:10px 14px;margin-top:12px;font-weight:500}
 .chk{width:100%;background:var(--card);padding:14px 16px;font-size:15px;line-height:1.7}.chk div{padding:7px 0;border-bottom:1px solid var(--line)}.chk div:last-child{border:0;font-weight:700}.chk em{font-style:normal;color:var(--red);font-weight:700}
 @media(max-width:760px){.envs{grid-template-columns:repeat(2,minmax(0,1fr));padding:18px}.duo,.part{grid-template-columns:minmax(0,1fr)}}
 </style>
-<section class="band" id="pick"><div class="in"><h2>تريد المظاريف فقط دون الأسئلة؟</h2><p class="lead">اطلبها وحدها، ولن تُسأل عن الأسئلة ولا الدرجة ولا الزمن. تستلم ملف PDF واحدًا، هذه صفحاته لثلاث شعب:</p>
+<section class="band" id="pick"><div class="in"><h2>تريد المظاريف فقط دون الأسئلة؟</h2><p class="lead">اطلبها وحدها، من <a href="#sched">جدول ترفعه</a> أو ببيانات تكتبها، ولن تُسأل عن الأسئلة ولا الدرجة ولا الزمن. تستلم ملف PDF واحدًا، هذه صفحاته لثلاث شعب:</p>
 <div class="envs" id="envs"></div>
 <div class="duo"><div><button class="btn cp" data-cp="msg3">انسخ رسالة المظاريف</button><pre id="msg3">أريد المظاريف فقط دون أسئلة:
 المادة ورمزها: مبادئ المحاسبة، محسب 101
@@ -257,6 +279,7 @@ footer{text-align:center}footer p{margin:14px auto 0}footer .act{display:flex;fl
 <section class="band" id="faq"><div class="in"><h2>أسئلة شائعة</h2><div class="faq">
 <details open><summary>هل تصلح للاختبارات الفصلية؟</summary><p>نعم. اذكر نوع الاختبار في رسالتك فيُكتب على الغلاف والأظرف ونموذج التظليل بدل «النهائي».</p></details>
 <details><summary>أريد المظاريف فقط دون الأسئلة، فهل يمكن؟</summary><p>نعم. اكتب «أريد المظاريف فقط»، وأرسل المادة ورمزها والفصل واليوم والتاريخ والفترة والمبنى، ولكل شعبة رقمها وقاعتها وعدد طلابها. فتستلم ملفًا واحدًا فيه ظرف لكل شعبة، وظرف عام إن تعددت الشعب، دون أن تُسأل عن الأسئلة.</p></details>
+<details><summary>جدولي فيه عدة مواد، فهل أكرر الطلب لكل مادة؟</summary><p>لا. ارفع الجدول مرة واحدة، فيخرج لكل مادة ملف مستقل بمظاريف شعبها. وإن أردت مادة واحدة فاذكرها.</p></details>
 <details><summary>هل تعمل على ChatGPT أو Gemini أو DeepSeek؟</summary><p>صُممت المهارة لـ Claude وجُرّبت عليه وحده. ويمكنك كتابة الأسئلة بأي منها ثم إخراج الملفات من Claude. <a href="#others">الطريقة والرسالة الجاهزة هنا</a>.</p></details>
 <details><summary>هل تدعم الأسئلة المقالية أو الصور والرسوم داخل السؤال؟</summary><p>لا. تدعم الاختيار من متعدد والصح والخطأ فقط، بنص دون صور.</p></details>
 <details><summary>هل أعتمد على الأسئلة التي تُوضع من الكتاب كما هي؟</summary><p>راجعها أولًا. يعطيك جدول المراجعة رقم الصفحة لكل سؤال حتى تتحقق بسرعة، وقد يقع خطأ خصوصًا في الكتب المصورة غير الواضحة. وإن كان الكتاب كبيرًا جدًّا فارفع الوحدات الداخلة في الاختبار فقط.</p></details>
@@ -272,13 +295,14 @@ const $=i=>document.getElementById(i);
 $('strip').innerHTML=[['env1','ظرف الشعبة الأولى'],['env2','ظرف الشعبة الثانية'],['env3','ظرف الشعبة الثالثة'],['general','الظرف العام'],['cover','الغلاف'],['q1','الأسئلة، الصفحة الأولى'],['q2','الأسئلة، الصفحة الثانية'],['sheet','نموذج التظليل']].map(([f,t])=>`<button data-f="${f}"><img class="paper" loading="lazy" src="img/${f}.webp" width="909" height="1286" alt="">${t}</button>`).join('');
 $('strip').onclick=e=>{const b=e.target.closest('button');if(!b)return;$('dlgi').src=`img/${b.dataset.f}.webp`;$('dlgi').alt=b.textContent;$('dlg').showModal()};
 $('envs').onclick=e=>{if(e.target.tagName!=='IMG')return;$('dlgi').src=e.target.src;$('dlgi').alt=e.target.alt;$('dlg').showModal()};
+document.querySelectorAll('.zoom').forEach(i=>i.onclick=()=>{$('dlgi').src=i.src;$('dlgi').alt=i.alt;$('dlg').showModal()});
 $('dlgx').onclick=()=>$('dlg').close();$('dlg').onclick=e=>{if(e.target===$('dlg'))$('dlg').close()};
 $('envs').innerHTML=[['env1','الشعبة ١٠٠٠١'],['env2','الشعبة ١٠٠٠٢'],['env3','الشعبة ١٠٠٠٣'],['general','الظرف العام']].map(([f,t])=>`<figure><img class="paper" src="img/${f}.webp" width="909" height="1286" alt="ظرف: ${t}">${t}</figure>`).join('');
 const ar=n=>String(n).replace(/\d/g,d=>'٠١٢٣٤٥٦٧٨٩'[d]);
 const F=[['اليوم والتاريخ','هجري، مثل: الخميس ٢٢/٧/١٤٤٨هـ',24.5,22],['الفصل والسنة','مثل: الأول ١٤٤٨',67,34],['المادة ورمزها','كما في الخطة: مبادئ المحاسبة، محسب ١٠١',24.5,34],['رقم الشعبة','لكل شعبة ظرف مستقل',44,39.4],['رقم المبنى','واحد للجميع، أو لكل شعبة مبناها',17,43.7],['رقم القاعة','لكل شعبة قاعتها',44,47.6],['الفترة','الأولى أو الثانية أو الثالثة',47,59.6],['عدد الطلاب','ومنه تُحسب الأوراق والمجموع',44,63.2],['اسم المدرب','مرة واحدة، ثم يُحفظ',44,80.8]];
 $('env').insertAdjacentHTML('beforeend',F.map((f,i)=>`<b style="left:${f[2]}%;top:${f[3]}%">${ar(i+1)}</b>`).join(''));
 $('fl').innerHTML=F.map((f,i)=>`<div><b>${ar(i+1)}</b><dt>${f[0]}</dt><dd>${f[1]}</dd></div>`).join('');
-$('say').innerHTML=['أريد المظاريف فقط دون أسئلة','أعطني مفتاح الإجابة فقط','أريد ورقة الأسئلة بوجهين وحدها','اختر من البنك 35 اختيارًا من متعدد و5 صح وخطأ','غيّر القاعة إلى 305 وأبقِ الأسئلة نفسها','هل أسئلة هذا الاختبار موجودة في البنك؟','ضع 20 سؤالًا من الوحدة الثالثة في الحقيبة المرفقة','استبدل السؤال 12 بسؤال آخر من الوحدة نفسها','اجعل الأرقام بالشكل 123'].map(t=>`<button>${t}</button>`).join('');
+$('say').innerHTML=['استخرج شعبي من جدول الاختبارات المرفق وجهّز مظاريفها','أريد المظاريف فقط دون أسئلة','أعطني مفتاح الإجابة فقط','أريد ورقة الأسئلة بوجهين وحدها','اختر من البنك 35 اختيارًا من متعدد و5 صح وخطأ','غيّر القاعة إلى 305 وأبقِ الأسئلة نفسها','هل أسئلة هذا الاختبار موجودة في البنك؟','ضع 20 سؤالًا من الوحدة الثالثة في الحقيبة المرفقة','استبدل السؤال 12 بسؤال آخر من الوحدة نفسها','اجعل الأرقام بالشكل 123'].map(t=>`<button>${t}</button>`).join('');
 const copy=async(t,b)=>{const o=b.textContent;let m='نُسخ';try{await navigator.clipboard.writeText(t)}catch{m='تعذر النسخ، فحدد النص وانسخه'}b.textContent=m;b.classList.add('ok');setTimeout(()=>{b.textContent=o;b.classList.remove('ok')},1400)};
 $('say').onclick=e=>{const b=e.target.closest('button');if(b&&!b.classList.contains('ok'))copy(b.textContent,b)};
 document.querySelectorAll('.cp').forEach(b=>b.onclick=()=>{if(!b.classList.contains('ok'))copy($(b.dataset.cp).textContent,b)});
