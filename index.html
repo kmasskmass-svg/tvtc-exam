@@ -26,7 +26,7 @@
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#1b1014);--ink:light-dark(#1d171b,#f8edef);--soft:light-dark(#5d4e55,#cdb6bc);--rose:light-dark(#ffc9d1,#4a1726);--pale:light-dark(#fff0f2,#2a161d);--red:light-dark(#b80f3a,#ff8ca3);--line:light-dark(#e7bcc4,#633442);--card:light-dark(#fff,#24141a);--on:light-dark(#fff,#1b1014)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}html{scroll-padding-top:70px;scroll-behavior:smooth}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:70px}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.8 'IBM Plex Sans Arabic',Tahoma,sans-serif;overflow-x:clip}
 h1,h2,h3{font-family:Alexandria,Tahoma,sans-serif;line-height:1.35;margin:0;text-wrap:balance}h1{font-size:clamp(32px,4.6vw,52px);font-weight:800}h2{font-size:clamp(27px,3.4vw,40px);font-weight:800}h3{font-size:19px;font-weight:700}
 p{margin:0;max-width:68ch}a{color:var(--red)}img{max-width:100%;height:auto;display:block}
@@ -38,7 +38,7 @@ p{margin:0;max-width:68ch}a{color:var(--red)}img{max-width:100%;height:auto;disp
 .paper{background:#fff;box-shadow:0 2px 4px #0002,0 14px 34px #0003}
 bdi.code,code{font-family:ui-monospace,Consolas,monospace;font-size:.9em;overflow-wrap:anywhere}
 @media(max-width:600px){.stack thead{display:none}.stack tr{display:grid;padding:10px 0;border-bottom:2px solid var(--line)}.stack td{border:0!important;padding:3px 12px!important}.stack td:nth-child(1)::before{content:"السؤال "}.stack td:nth-child(3)::before{content:"الإجابة: "}.stack td:nth-child(4)::before{content:"الوحدة "}.stack td:nth-child(5)::before{content:"الصفحة "}}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style></head><body>
 
 <style>
@@ -49,7 +49,7 @@ nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid
 .dots{position:absolute;inset:0 50% 0 0;width:50%;height:100%;opacity:.5}
 @media(max-width:760px){.hero .in{grid-template-columns:minmax(0,1fr);gap:26px}.dots{inset:auto 0 0 0;width:100%;height:330px}}
 </style>
-<nav aria-label="أقسام الصفحة"><div><a href="#out">المخرجات</a><a href="#why">المزايا</a><a href="#need">المتطلبات</a><a href="#install">التنصيب</a><a href="#data">ما توفره أنت</a><a href="#use">الاستخدام</a><a href="#pick">المظاريف وحدها</a><a href="#print">الطباعة</a><a href="#faq">أسئلة شائعة</a></div></nav>
+<nav aria-label="أقسام الصفحة"><div><a href="#out">المخرجات</a><a href="#why">المزايا</a><a href="#need">المتطلبات</a><a href="#install">التنصيب</a><a href="#data">ما توفره أنت</a><a href="#use">الاستخدام</a><a href="#pick">المظاريف وحدها</a><a href="#print">الطباعة</a><a href="#others">مع غير Claude</a><a href="#faq">أسئلة شائعة</a></div></nav>
 <header class="band rose hero">
 <svg class="dots" aria-hidden="true"><defs><pattern id="b" width="74" height="74" patternUnits="userSpaceOnUse"><circle cx="37" cy="37" r="24" fill="none" stroke="var(--red)" stroke-opacity=".32" stroke-width="2"/></pattern></defs><rect width="100%" height="100%" fill="url(#b)"/></svg>
 <div class="in"><div><h1>ملف اختبارك النهائي كاملًا من رسالة واحدة</h1>
@@ -103,7 +103,7 @@ dialog{border:0;padding:0;background:#fff;max-width:min(94vw,820px);max-height:9
 @media(max-width:760px){.need{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band" id="need"><div class="in"><h2>المتطلبات</h2><div class="need">
-<div><h3>حساب في Claude</h3><p>المهارات متاحة في جميع الباقات، ومنها المجانية. غير أن حدود الاستخدام في المجانية أقل، فقد لا تكفي لقراءة كتاب كامل.</p></div>
+<div><h3>حساب في Claude</h3><p>هو الأداة التي صُممت لها المهارة. المهارات متاحة في جميع الباقات، ومنها المجانية. غير أن حدود الاستخدام في المجانية أقل، فقد لا تكفي لقراءة كتاب كامل. ولديك غيره؟ <a href="#others">انظر ما يمكنك فعله</a>.</p></div>
 <div><h3>تفعيل تنفيذ الأكواد وإنشاء الملفات</h3><p>المهارة تبني ملفات PDF بنفسها، فلا تعمل من دون هذا الخيار. وموضعه في خطوات التنصيب أدناه.</p></div>
 <div><h3>لا برامج على جهازك</h3><p>لا تحتاج إلى Word ولا إلى خطوط أو برامج إضافية، فالبناء يجري داخل Claude. يكفيك متصفح وقارئ PDF.</p></div>
 <div><h3>طابعة تطبع على الوجهين</h3><p>لورقة الأسئلة بوجهين فقط. أما بقية الملفات فورق A4 عادي.</p></div>
@@ -228,11 +228,36 @@ summary{cursor:pointer;font-weight:700;padding:14px 0;min-height:44px}
 <div class="flip" id="flip"></div>
 <ul class="tips"><li>اطبع ظرفًا واحدًا لكل شعبة وألصقه على ظرفها.</li><li>اطبع من ورقة الأسئلة ونموذج التظليل بعدد «المجموع» المكتوب على الظرف، فهو يشمل الأوراق الإضافية.</li><li>اختر «الحجم الفعلي» (<bdi dir="ltr">Actual size</bdi>) إن ظهرت الهوامش مقصوصة أو مصغرة.</li><li>احفظ ملف المفتاح بعيدًا عن ملفات الطباعة، ولا ترسله مع ملف الاختبار.</li><li>راجع الأسئلة والمفتاح بنفسك قبل التسليم للجنة، فالمسؤولية عنهما على المدرب.</li></ul></div></section>
 
+<style>
+.oth{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:34px;margin-top:32px;align-items:start}.main{background:var(--ink);color:var(--bg);padding:26px}.main p{margin-top:8px}.main .btn{border-color:var(--bg);color:var(--bg);margin-top:18px}
+.ot{margin:0}.ot div{border-top:1px solid var(--line);padding:14px 0}.ot dt{font:700 18px Alexandria,Tahoma,sans-serif}.ot dd{margin:4px 0 0}
+.way{list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.way li{background:var(--card);padding:16px}.way strong{display:block;color:var(--red);font-size:18px}
+@media(max-width:760px){.oth,.way{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band pale" id="others"><div class="in"><h2>صُممت لـ Claude، ويمكن الاستعانة بغيره</h2>
+<div class="oth"><div class="main"><h3>Claude هو الخيار الموصى به</h3><p>عليه بُنيت المهارة وجُرّبت، وفيه تتم الخطوات كلها في محادثة واحدة: من قراءة الأسئلة أو الحقيبة إلى المظاريف والمفتاح ملفات PDF.</p><a class="btn" href="#install">نصّبها على Claude</a></div>
+<dl class="ot"><div><dt>ChatGPT</dt><dd>يقبل رفع المهارات في حسابات الأعمال والمؤسسات والتعليم. لم تُجرَّب عليه هذه المهارة. <a href="https://help.openai.com/en/articles/20001066">المصدر</a></dd></div><div><dt>Gemini</dt><dd>يقبل رفع المهارات من موقعه، ولا يدعم البرامج التي تحتاج إلى الإنترنت، فقد يلزم تعديلها لتخرج الملفات. لم تُجرَّب عليه. <a href="https://support.google.com/gemini?p=pn_skills">المصدر</a></dd></div><div><dt>DeepSeek</dt><dd>لم نجد في تطبيقه ميزة رسمية لرفع المهارات، فاستعمله لكتابة الأسئلة فقط.</dd></div></dl></div>
+<h3 style="margin-top:44px;font-size:24px">اكتب الأسئلة حيث شئت، وأخرج الملفات من Claude</h3>
+<ol class="way"><li><strong>انسخ الرسالة</strong>وألصقها في ChatGPT أو Gemini أو DeepSeek، وأرفق الحقيبة أو الكتاب.</li><li><strong>راجع الأسئلة</strong>وإجاباتها على أرقام الصفحات المذكورة معها.</li><li><strong>ألصقها في Claude</strong>مع بيانات المادة والشعب، فتبني المهارة الملفات بالتصميم نفسه.</li></ol>
+<p style="margin:18px 0">وهذا نافع أيضًا لمن يستعمل Claude مجانًا، فيوفر حدَّه لإخراج الملفات.</p>
+<button class="btn cp" data-cp="msg4">انسخ رسالة الأسئلة</button><pre id="msg4">اقرأ الملف المرفق كله، وضع منه وحده أسئلة اختبار:
+- 35 سؤال اختيار من متعدد، لكل سؤال أربعة خيارات، و5 أسئلة صح وخطأ.
+- وزّع الأسئلة على الوحدات بحسب حجمها، ونوّع بين التذكر والفهم والتطبيق.
+- لكل سؤال إجابة صحيحة واحدة موجودة في المادة، والخيارات متقاربة في الطول.
+- لا تستعمل «جميع ما سبق» ولا «لا شيء مما سبق»، ولا تكرر الفكرة، ولا تجعل سؤالًا يكشف جواب غيره.
+- وازن حروف الإجابات الصحيحة بين أ و ب و ج و د.
+- حُلّ المسائل الحسابية مرتين قبل كتابة الإجابة.
+اكتب كل سؤال بهذا الشكل دون جداول:
+1. نص السؤال
+أ) ... ب) ... ج) ... د) ...
+الإجابة: ب | الوحدة: ... | الصفحة: ...</pre></div></section>
+
 <style>.faq details{border-top:1px solid var(--line)}.faq details:last-child{border-bottom:1px solid var(--line)}.faq{margin-top:24px}.faq p{padding-bottom:18px}
 footer{text-align:center}footer p{margin:14px auto 0}footer .act{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin:24px 0}</style>
 <section class="band" id="faq"><div class="in"><h2>أسئلة شائعة</h2><div class="faq">
 <details open><summary>هل تصلح للاختبارات الفصلية؟</summary><p>نعم. اذكر نوع الاختبار في رسالتك فيُكتب على الغلاف والأظرف ونموذج التظليل بدل «النهائي».</p></details>
 <details><summary>أريد المظاريف فقط دون الأسئلة، فهل يمكن؟</summary><p>نعم. اكتب «أريد المظاريف فقط»، وأرسل المادة ورمزها والفصل واليوم والتاريخ والفترة والمبنى، ولكل شعبة رقمها وقاعتها وعدد طلابها. فتستلم ملفًا واحدًا فيه ظرف لكل شعبة، وظرف عام إن تعددت الشعب، دون أن تُسأل عن الأسئلة.</p></details>
+<details><summary>هل تعمل على ChatGPT أو Gemini أو DeepSeek؟</summary><p>صُممت المهارة لـ Claude وجُرّبت عليه وحده. ويمكنك كتابة الأسئلة بأي منها ثم إخراج الملفات من Claude. <a href="#others">الطريقة والرسالة الجاهزة هنا</a>.</p></details>
 <details><summary>هل تدعم الأسئلة المقالية أو الصور والرسوم داخل السؤال؟</summary><p>لا. تدعم الاختيار من متعدد والصح والخطأ فقط، بنص دون صور.</p></details>
 <details><summary>هل أعتمد على الأسئلة التي تُوضع من الكتاب كما هي؟</summary><p>راجعها أولًا. يعطيك جدول المراجعة رقم الصفحة لكل سؤال حتى تتحقق بسرعة، وقد يقع خطأ خصوصًا في الكتب المصورة غير الواضحة. وإن كان الكتاب كبيرًا جدًّا فارفع الوحدات الداخلة في الاختبار فقط.</p></details>
 <details><summary>هل تصحح أوراق الطلاب؟</summary><p>لا. تعطيك المفتاح مظللًا لتقارن به، ولا تقرأ الأوراق المصوّرة.</p></details>
