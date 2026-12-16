@@ -37,6 +37,7 @@ p{margin:0;max-width:68ch}a{color:var(--red)}img{max-width:100%;height:auto;disp
 :focus-visible{outline:3px solid var(--red);outline-offset:3px}
 .paper{background:#fff;box-shadow:0 2px 4px #0002,0 14px 34px #0003}
 bdi.code,code{font-family:ui-monospace,Consolas,monospace;font-size:.9em;overflow-wrap:anywhere}
+@media(max-width:600px){.stack thead{display:none}.stack tr{display:grid;padding:10px 0;border-bottom:2px solid var(--line)}.stack td{border:0!important;padding:3px 12px!important}.stack td:nth-child(1)::before{content:"السؤال "}.stack td:nth-child(3)::before{content:"الإجابة: "}.stack td:nth-child(4)::before{content:"الوحدة "}.stack td:nth-child(5)::before{content:"الصفحة "}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style></head><body>
 
@@ -48,7 +49,7 @@ nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid
 .dots{position:absolute;inset:0 50% 0 0;width:50%;height:100%;opacity:.5}
 @media(max-width:760px){.hero .in{grid-template-columns:minmax(0,1fr);gap:26px}.dots{inset:auto 0 0 0;width:100%;height:330px}}
 </style>
-<nav aria-label="أقسام الصفحة"><div><a href="#out">المخرجات</a><a href="#why">المزايا</a><a href="#need">المتطلبات</a><a href="#install">التنصيب</a><a href="#data">ما توفره أنت</a><a href="#use">الاستخدام</a><a href="#print">الطباعة</a><a href="#faq">أسئلة شائعة</a></div></nav>
+<nav aria-label="أقسام الصفحة"><div><a href="#out">المخرجات</a><a href="#why">المزايا</a><a href="#need">المتطلبات</a><a href="#install">التنصيب</a><a href="#data">ما توفره أنت</a><a href="#use">الاستخدام</a><a href="#pick">المظاريف وحدها</a><a href="#print">الطباعة</a><a href="#faq">أسئلة شائعة</a></div></nav>
 <header class="band rose hero">
 <svg class="dots" aria-hidden="true"><defs><pattern id="b" width="74" height="74" patternUnits="userSpaceOnUse"><circle cx="37" cy="37" r="24" fill="none" stroke="var(--red)" stroke-opacity=".32" stroke-width="2"/></pattern></defs><rect width="100%" height="100%" fill="url(#b)"/></svg>
 <div class="in"><div><h1>ملف اختبارك النهائي كاملًا من رسالة واحدة</h1>
@@ -63,7 +64,7 @@ nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid
 dialog{border:0;padding:0;background:#fff;max-width:min(94vw,820px);max-height:94vh;overflow:auto}dialog::backdrop{background:#000b}dialog button{position:sticky;top:10px;margin:10px;z-index:1;background:#1d171b;color:#fff;border:0;border-radius:99px;min-height:44px;padding:0 20px;font:700 15px Alexandria,Tahoma,sans-serif;cursor:pointer}dialog img{width:100%;margin-top:-64px}
 @media(max-width:760px){.files{grid-template-columns:minmax(0,1fr)}}
 </style>
-<section class="band" id="out"><div class="in"><h2>ثلاثة ملفات، لكل منها وقته</h2><p class="lead">في كل مرة تستلم هذه الملفات، ولك أن تطلب واحدًا منها وحده.</p>
+<section class="band" id="out"><div class="in"><h2>ثلاثة ملفات، لكل منها وقته</h2><p class="lead">في كل مرة تستلم هذه الملفات، ولك أن تطلب واحدًا منها، أو <a href="#pick">المظاريف وحدها</a>.</p>
 <div class="files">
 <figure><div class="pic"><img class="paper" src="img/general.webp" width="909" height="1286" alt="الظرف العام لجميع الشعب"></div><h3>الاختبار كاملًا</h3><p>ظرف لكل شعبة، وظرف عام إن تعددت الشعب، ثم الغلاف والأسئلة ونموذج التظليل الفارغ. هذا ما تسلمه للجنة.</p></figure>
 <figure><div class="pic"><img class="paper" src="img/two1.webp" width="1286" height="909" alt="ورقة أسئلة عرضية في وجهها صفحتان متجاورتان"></div><h3>الأسئلة بوجهين</h3><p>الأسئلة في ورقة A4 عرضية، في كل وجه صفحتان متجاورتان، فتوفر الورق. وإن لم تتسع الورقة انتقلت إلى ورقة ثانية بدل تصغير الخط.</p></figure>
@@ -88,6 +89,8 @@ dialog{border:0;padding:0;background:#fff;max-width:min(94vw,820px);max-height:9
 <div class="opt"><b>خيارات طويلة: كل خيار في سطر</b><div><span>أ) تساوي مجموع الأرصدة المدينة والدائنة</span><span>ب) كفاية رأس المال في آخر الفترة</span></div></div></article>
 <article><h3>تنبهك قبل أن تطبع</h3><p>تفحص البيانات وتذكر لك الخلل، ولا تغيّر شيئًا من عندها. هذه أمثلة لما تنبه إليه:</p>
 <ul class="alert"><li>التاريخ المكتوب لا يوافق اليوم في تقويم أم القرى.</li><li>القاعة نفسها لشعبتين في فترة واحدة، ومجموع طلابهما ٤٤.</li><li>الدرجة ٤٠ لا تنقسم بالتساوي على ٣٥ سؤالًا.</li><li>الإجابات الصحيحة متركزة في حرف واحد.</li><li>سؤال في البنك يناقض مفتاحُه شرحَه.</li></ul></article>
+<article><h3>تضع الأسئلة من الحقيبة أو الكتاب</h3><p>ترفع المادة كاملة وتحدد الوحدات والعدد والصعوبة، فتضع الأسئلة منها وحدها، ومع كل سؤال رقم صفحته لتراجعه.</p><p style="margin:0"><a href="#book">شاهد الطريقة وجدول المراجعة</a></p></article>
+<article><h3>تُخرج المظاريف وحدها</h3><p>إن كانت الأسئلة جاهزة عندك فاطلب المظاريف فقط، ظرفًا لكل شعبة والظرف العام، بمجاميع الأوراق محسوبة.</p><p style="margin:0"><a href="#pick">شاهد المظاريف ورسالتها</a></p></article>
 <article><h3>تختار من بنك أسئلتك بتوازن</h3><p>توزع الأسئلة على الوحدات بحسب حجمها، وتخلط الخيارات، وتوازن حروف الإجابات. ولك أن تحدد أسئلة بأرقامها أو تستبعد غيرها.</p>
 <div class="bars" aria-label="مثال: توزيع متوازن لإجابات ٣٥ سؤالًا"><div>أ<i style="width:100%"></i>٩</div><div>ب<i style="width:100%"></i>٩</div><div>ج<i style="width:100%"></i>٩</div><div>د<i style="width:88.9%"></i>٨</div></div><p class="small" style="margin:12px 0 0">مثال توضيحي لتوزيع ٣٥ إجابة على الحروف الأربعة.</p></article>
 <article><h3>نموذج تظليل على قدر أسئلتك</h3><p>يتسع حتى ٧٥ سؤالًا، وليس لأسئلة الصح والخطأ فيه إلا دائرتان، فلا يظلل الطالب خيارًا غير موجود.</p>
@@ -145,8 +148,9 @@ dialog{border:0;padding:0;background:#fff;max-width:min(94vw,820px);max-height:9
 .chat{display:grid;gap:12px;background:var(--card);padding:20px;border:1px solid var(--line)}.file{display:flex;justify-content:space-between;gap:10px;border:1px solid var(--line);padding:9px 14px;border-radius:9px;font-weight:500}
 summary{cursor:pointer;font-weight:700;padding:14px 0;min-height:44px}
 .book{display:grid;grid-template-columns:200px minmax(0,1fr);gap:34px;background:var(--rose);padding:28px;margin-top:20px;align-items:start}.book ul{margin:12px 0 0;padding-inline-start:20px}.book li{margin:6px 0}
+.flow{grid-column:1/-1}.flow ol{list-style:none;margin:14px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}.flow li{background:var(--card);padding:14px;margin:0!important;font-size:15.5px;line-height:1.7}.flow li strong{display:block;color:var(--red);font-size:18px}.rev{width:100%;border-collapse:collapse;background:var(--card);margin-top:12px;font-size:15.5px}.rev th,.rev td{text-align:start;padding:10px 12px;border-bottom:1px solid var(--line)}
 .bk{height:260px;background:#b80f3a;border-radius:4px 10px 10px 4px;border-right:16px solid #860a29;box-shadow:-7px 7px 0 #fff,-9px 9px 0 #1d171b55,-14px 18px 26px #0003;padding:34px 18px;color:#fff}.bk i{font:800 23px/1.5 Alexandria,Tahoma,sans-serif;display:block;border-block:2px solid #fff8;padding:12px 0}
-@media(max-width:760px){.book{grid-template-columns:minmax(0,1fr);padding:22px 16px}.bk{width:150px;height:180px;padding:20px 12px}.bk i{font-size:18px}}
+@media(max-width:760px){.flow ol{grid-template-columns:minmax(0,1fr)}.book{grid-template-columns:minmax(0,1fr);padding:22px 16px}.bk{width:150px;height:180px;padding:20px 12px}.bk i{font-size:18px}}
 @media(max-width:760px){.use,.src{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band pale" id="use"><div class="in"><h2>طريقة الاستخدام</h2><p class="lead">انسخ الرسالة، وغيّر البيانات، وأرسلها إلى Claude. ولست ملزمًا بهذه الصيغة، فاكتب بما يسهل عليك.</p>
@@ -164,14 +168,16 @@ summary{cursor:pointer;font-weight:700;padding:14px 0;min-height:44px}
 الأسئلة: في الملف المرفق (أو: من الحقيبة المرفقة)</pre></div>
 <div><h3 style="margin:8px 0 16px">وهذا ما يحدث بعد الإرسال</h3><div class="chat"><div class="bub me">رسالتك، ومعها ملف الأسئلة أو الحقيبة</div><div class="bub ai">يسألك عن الناقص إن وُجد، في سؤال واحد.</div><div class="bub ai">يبني الملفات، ويفحصها صورةً صورة، ثم يسلمها مع تنبيهاته:</div><div class="file">الاختبار كاملًا<span>PDF</span></div><div class="file">أسئلة بوجهين<span>PDF</span></div><div class="file">مفتاح الإجابة<span>PDF</span></div></div></div></div>
 <h3 style="margin-top:52px;font-size:24px">من أين تأتي الأسئلة؟ أربع طرق</h3>
-<div class="book"><div class="bk" aria-hidden="true"><i>الحقيبة التدريبية</i></div><div><h3>من الحقيبة التدريبية أو الكتاب كاملًا</h3><p>ليس لديك أسئلة جاهزة؟ ارفع الحقيبة أو الكتاب، واذكر شروطك، فيقرأ Claude المادة ويضع الأسئلة منها وحدها:</p>
+<div class="book" id="book"><div class="bk" aria-hidden="true"><i>الحقيبة التدريبية</i></div><div><h3>من الحقيبة التدريبية أو الكتاب كاملًا</h3><p>ليس لديك أسئلة جاهزة؟ ارفع الحقيبة أو الكتاب، واذكر شروطك، فيقرأ Claude المادة ويضع الأسئلة منها وحدها:</p>
 <ul><li><strong>تحدد أنت:</strong> الوحدات الداخلة، وعدد الأسئلة من كل نوع، ومستوى الصعوبة، ووزن كل وحدة إن كان لها توزيع مقرر.</li><li><strong>ويلتزم هو:</strong> إجابة صحيحة واحدة لكل سؤال، وخيارات متقاربة، وتنوع بين التذكر والفهم والتطبيق، وبلا تكرار ولا سؤال يكشف جواب غيره.</li><li><strong>وتراجع قبل البناء:</strong> يعرض عليك جدولًا فيه كل سؤال وإجابته ووحدته ورقم صفحته في المادة، ولا تُبنى الملفات حتى تعتمده.</li></ul>
 <button class="btn cp" data-cp="msg2" style="margin-top:16px">انسخ رسالة الحقيبة</button><pre id="msg2">هذه حقيبة المقرر مرفقة. ضع منها أسئلة الاختبار النهائي:
 الوحدات الداخلة: من الأولى إلى الخامسة
 العدد: 35 اختيارًا من متعدد و5 صح وخطأ
 الصعوبة: ثلث سهل، ونصف متوسط، والباقي صعب
 التوزيع: بحسب حجم كل وحدة
-اعرض عليّ الأسئلة وأرقام صفحاتها قبل بناء الملفات.</pre></div></div>
+اعرض عليّ الأسئلة وأرقام صفحاتها قبل بناء الملفات.</pre></div>
+<div class="flow"><h3>من الكتاب إلى الاختبار</h3><ol><li><strong>ترفع</strong> الحقيبة أو الكتاب وتكتب شروطك.</li><li><strong>يقرأ</strong> الوحدات الداخلة كلها ويوزع الأسئلة عليها.</li><li><strong>يحل</strong> الأسئلة من جديد ويحسب المسائل للتحقق من المفتاح.</li><li><strong>تراجع</strong> الجدول وتعدّل ما تشاء.</li><li><strong>يبني</strong> الملفات الثلاثة بعد اعتمادك.</li></ol>
+<h3 style="margin-top:26px">وهذا شكل جدول المراجعة</h3><table class="rev stack"><thead><tr><th>م</th><th>السؤال</th><th>الإجابة</th><th>الوحدة</th><th>الصفحة</th></tr></thead><tbody><tr><td>٤</td><td>الدفتر الذي تُسجل فيه العمليات أولًا بأول بحسب تاريخها هو:</td><td>دفتر اليومية</td><td>الثانية</td><td>٢٧</td></tr><tr><td>١٠</td><td>آلة تكلفتها ٥٠,٠٠٠ ريال وعمرها الإنتاجي ٥ سنوات بلا قيمة متبقية، فقسط الإهلاك الثابت السنوي:</td><td>١٠,٠٠٠</td><td>الرابعة</td><td>٦٣</td></tr><tr><td>٢٩</td><td>المخزون من الأصول الثابتة.</td><td>خطأ</td><td>الأولى</td><td>١٢</td></tr></tbody></table><p class="small" style="margin-top:8px">مثال توضيحي، وأرقام الصفحات فيه افتراضية.</p></div></div>
 <div class="src"><div><h3>أسئلة من ملف</h3><p>أرفق ملف Word أو PDF أو صورة واضحة، فتُنقل الأسئلة بنصها.</p></div><div><h3>أسئلة مكتوبة</h3><p>ألصقها في الرسالة، وضع الإجابة بعد كل سؤال أو اجمع الإجابات في آخرها.</p></div><div><h3>أسئلة من بنكك</h3><p>أرسل رابط البنك على <bdi class="code">github.io</bdi>، واذكر كم سؤالًا تريد من كل نوع.</p></div></div>
 <details style="margin-top:26px"><summary>كيف يُجهَّز بنك الأسئلة حتى تقرأه المهارة؟</summary><p>تقرأ المهارة البنك من صفحة <bdi class="code">index.html</bdi> في مستودع عام، وفيها عنصر معرّفه <bdi class="code">bank-data</bdi> بهذه الصيغة. ولا يلزمك كتابته بيدك: أعطِ Claude أسئلتك واطلب منه صفحة بهذه الصيغة.</p>
 <button class="btn cp" data-cp="bank" style="margin-top:14px">انسخ الصيغة</button><pre class="ltr" id="bank">&lt;script type="application/json" id="bank-data"&gt;
@@ -187,6 +193,33 @@ summary{cursor:pointer;font-weight:700;padding:14px 0;min-height:44px}
 <h3 style="margin-top:44px">طلبات أخرى تصلح لها</h3><p class="small">اضغط العبارة لنسخها.</p><div class="say" id="say"></div></div></section>
 
 <style>
+.envs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;background:var(--rose);padding:28px;margin-top:30px}.envs figure{margin:0;text-align:center;font-weight:500}.envs img{margin-bottom:10px;cursor:zoom-in}
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:34px;margin-top:30px}.duo ul{margin:10px 0 0;padding-inline-start:20px}
+.part{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px;margin-top:22px}.part article>.pic{background:var(--rose);height:270px;display:grid;place-items:center;overflow:hidden;margin-bottom:14px;padding:16px}.part .pic img{max-height:236px;width:auto;max-width:100%}.part q{display:block;quotes:none;background:var(--pale);padding:10px 14px;margin-top:12px;font-weight:500}
+.chk{width:100%;background:var(--card);padding:14px 16px;font-size:15px;line-height:1.7}.chk div{padding:7px 0;border-bottom:1px solid var(--line)}.chk div:last-child{border:0;font-weight:700}.chk em{font-style:normal;color:var(--red);font-weight:700}
+@media(max-width:760px){.envs{grid-template-columns:repeat(2,minmax(0,1fr));padding:18px}.duo,.part{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="pick"><div class="in"><h2>تريد المظاريف فقط دون الأسئلة؟</h2><p class="lead">اطلبها وحدها، ولن تُسأل عن الأسئلة ولا الدرجة ولا الزمن. تستلم ملف PDF واحدًا، هذه صفحاته لثلاث شعب:</p>
+<div class="envs" id="envs"></div>
+<div class="duo"><div><button class="btn cp" data-cp="msg3">انسخ رسالة المظاريف</button><pre id="msg3">أريد المظاريف فقط دون أسئلة:
+المادة ورمزها: مبادئ المحاسبة، محسب 101
+الفصل التدريبي: الأول
+اليوم والتاريخ: الخميس 22/7/1448هـ
+الفترة: الأولى
+رقم المبنى: 15
+الشعب:
+- 10001، القاعة 301، 24 طالبًا
+- 10002، القاعة 302، 20 طالبًا
+- 10003، القاعة 303، 18 طالبًا، الفترة الثانية</pre></div>
+<div><h3>ما الذي تحسبه المظاريف عنك؟</h3><ul><li>المجموع على كل ظرف: عدد الطلاب مع الأوراق الإضافية، مثل ٢٤ + ٣ = ٢٧.</li><li>الظرف العام يجمع الشعب كلها: ٦٢ طالبًا و٩ أوراق إضافية، فالمجموع ٧١. ويخرج إن تعددت الشعب فقط.</li><li>الأوراق الإضافية ثلاث لكل شعبة، وتغيّرها لشعبة واحدة أو للجميع.</li><li>لكل شعبة أن تختلف في يومها وتاريخها وفترتها ومبناها ورقمها المرجعي، فيظهر ذلك على ظرفها.</li><li>تنبهك إن خالف اليوم تاريخه، أو تكررت قاعة لشعبتين في فترة واحدة.</li></ul></div></div>
+<h3 style="margin-top:56px;font-size:24px">ولك أن تطلب غيرها وحده</h3>
+<div class="part">
+<article><div class="pic"><img class="paper" src="img/two2.webp" width="1286" height="909" alt="الوجه الثاني من ورقة الأسئلة"></div><h3>ورقة الأسئلة بوجهين</h3><p>حين تكون المظاريف والغلاف جاهزة عندك، أو تريد اختبارًا قصيرًا أو واجبًا للطباعة.</p><q>أريد ورقة الأسئلة بوجهين وحدها</q></article>
+<article><div class="pic"><img class="paper" src="img/key.webp" width="909" height="1286" alt="مفتاح إجابة مظلل"></div><h3>مفتاح الإجابة</h3><p>لاختبار سبق أن أعددته: أرفق أسئلته وإجاباته مع بيانات المادة والشعب، فيخرج المفتاح مظللًا على النموذج نفسه.</p><q>أعطني مفتاح الإجابة فقط</q></article>
+<article><div class="pic"><div class="chk"><div>السؤال ٤: مطابق للبنك</div><div>السؤال ٥: <em>إجابته تخالف البنك</em></div><div>السؤال ١٢: <em>غير موجود بنصه</em></div><div>٢٨ مطابقًا، و٢ غير مطابقين</div></div></div><h3>فحص اختبارك على البنك</h3><p>تقارن كل سؤال ببنكك، فتعرف ما ليس فيه وما خالفت إجابتُه البنك. والصورة من فحص تجريبي لثلاثين سؤالًا.</p><q>هل أسئلة هذا الاختبار موجودة في البنك؟</q></article>
+</div></div></section>
+
+<style>
 .flip{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:30px;margin-top:34px}.flip figure{margin:0;background:var(--card);padding:22px}.flip svg{width:100%;height:auto;display:block}.flip figcaption{margin-top:12px}.flip text{font:700 15px 'IBM Plex Sans Arabic',Tahoma,sans-serif;fill:#1d171b;text-anchor:middle}
 .tips{columns:2;column-gap:48px;margin:30px 0 0;padding-inline-start:20px}.tips li{break-inside:avoid;margin-bottom:10px}
 @media(max-width:760px){.flip{grid-template-columns:minmax(0,1fr)}.tips{columns:1}}
@@ -199,6 +232,7 @@ summary{cursor:pointer;font-weight:700;padding:14px 0;min-height:44px}
 footer{text-align:center}footer p{margin:14px auto 0}footer .act{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin:24px 0}</style>
 <section class="band" id="faq"><div class="in"><h2>أسئلة شائعة</h2><div class="faq">
 <details open><summary>هل تصلح للاختبارات الفصلية؟</summary><p>نعم. اذكر نوع الاختبار في رسالتك فيُكتب على الغلاف والأظرف ونموذج التظليل بدل «النهائي».</p></details>
+<details><summary>أريد المظاريف فقط دون الأسئلة، فهل يمكن؟</summary><p>نعم. اكتب «أريد المظاريف فقط»، وأرسل المادة ورمزها والفصل واليوم والتاريخ والفترة والمبنى، ولكل شعبة رقمها وقاعتها وعدد طلابها. فتستلم ملفًا واحدًا فيه ظرف لكل شعبة، وظرف عام إن تعددت الشعب، دون أن تُسأل عن الأسئلة.</p></details>
 <details><summary>هل تدعم الأسئلة المقالية أو الصور والرسوم داخل السؤال؟</summary><p>لا. تدعم الاختيار من متعدد والصح والخطأ فقط، بنص دون صور.</p></details>
 <details><summary>هل أعتمد على الأسئلة التي تُوضع من الكتاب كما هي؟</summary><p>راجعها أولًا. يعطيك جدول المراجعة رقم الصفحة لكل سؤال حتى تتحقق بسرعة، وقد يقع خطأ خصوصًا في الكتب المصورة غير الواضحة. وإن كان الكتاب كبيرًا جدًّا فارفع الوحدات الداخلة في الاختبار فقط.</p></details>
 <details><summary>هل تصحح أوراق الطلاب؟</summary><p>لا. تعطيك المفتاح مظللًا لتقارن به، ولا تقرأ الأوراق المصوّرة.</p></details>
@@ -212,12 +246,14 @@ footer{text-align:center}footer p{margin:14px auto 0}footer .act{display:flex;fl
 const $=i=>document.getElementById(i);
 $('strip').innerHTML=[['env1','ظرف الشعبة الأولى'],['env2','ظرف الشعبة الثانية'],['env3','ظرف الشعبة الثالثة'],['general','الظرف العام'],['cover','الغلاف'],['q1','الأسئلة، الصفحة الأولى'],['q2','الأسئلة، الصفحة الثانية'],['sheet','نموذج التظليل']].map(([f,t])=>`<button data-f="${f}"><img class="paper" loading="lazy" src="img/${f}.webp" width="909" height="1286" alt="">${t}</button>`).join('');
 $('strip').onclick=e=>{const b=e.target.closest('button');if(!b)return;$('dlgi').src=`img/${b.dataset.f}.webp`;$('dlgi').alt=b.textContent;$('dlg').showModal()};
+$('envs').onclick=e=>{if(e.target.tagName!=='IMG')return;$('dlgi').src=e.target.src;$('dlgi').alt=e.target.alt;$('dlg').showModal()};
 $('dlgx').onclick=()=>$('dlg').close();$('dlg').onclick=e=>{if(e.target===$('dlg'))$('dlg').close()};
+$('envs').innerHTML=[['env1','الشعبة ١٠٠٠١'],['env2','الشعبة ١٠٠٠٢'],['env3','الشعبة ١٠٠٠٣'],['general','الظرف العام']].map(([f,t])=>`<figure><img class="paper" src="img/${f}.webp" width="909" height="1286" alt="ظرف: ${t}">${t}</figure>`).join('');
 const ar=n=>String(n).replace(/\d/g,d=>'٠١٢٣٤٥٦٧٨٩'[d]);
 const F=[['اليوم والتاريخ','هجري، مثل: الخميس ٢٢/٧/١٤٤٨هـ',24.5,22],['الفصل والسنة','مثل: الأول ١٤٤٨',67,34],['المادة ورمزها','كما في الخطة: مبادئ المحاسبة، محسب ١٠١',24.5,34],['رقم الشعبة','لكل شعبة ظرف مستقل',44,39.4],['رقم المبنى','واحد للجميع، أو لكل شعبة مبناها',17,43.7],['رقم القاعة','لكل شعبة قاعتها',44,47.6],['الفترة','الأولى أو الثانية أو الثالثة',47,59.6],['عدد الطلاب','ومنه تُحسب الأوراق والمجموع',44,63.2],['اسم المدرب','مرة واحدة، ثم يُحفظ',44,80.8]];
 $('env').insertAdjacentHTML('beforeend',F.map((f,i)=>`<b style="left:${f[2]}%;top:${f[3]}%">${ar(i+1)}</b>`).join(''));
 $('fl').innerHTML=F.map((f,i)=>`<div><b>${ar(i+1)}</b><dt>${f[0]}</dt><dd>${f[1]}</dd></div>`).join('');
-$('say').innerHTML=['أعطني مفتاح الإجابة فقط','أريد ورقة الأسئلة بوجهين وحدها','اختر من البنك 35 اختيارًا من متعدد و5 صح وخطأ','غيّر القاعة إلى 305 وأبقِ الأسئلة نفسها','هل أسئلة هذا الاختبار موجودة في البنك؟','ضع 20 سؤالًا من الوحدة الثالثة في الحقيبة المرفقة','استبدل السؤال 12 بسؤال آخر من الوحدة نفسها','اجعل الأرقام بالشكل 123'].map(t=>`<button>${t}</button>`).join('');
+$('say').innerHTML=['أريد المظاريف فقط دون أسئلة','أعطني مفتاح الإجابة فقط','أريد ورقة الأسئلة بوجهين وحدها','اختر من البنك 35 اختيارًا من متعدد و5 صح وخطأ','غيّر القاعة إلى 305 وأبقِ الأسئلة نفسها','هل أسئلة هذا الاختبار موجودة في البنك؟','ضع 20 سؤالًا من الوحدة الثالثة في الحقيبة المرفقة','استبدل السؤال 12 بسؤال آخر من الوحدة نفسها','اجعل الأرقام بالشكل 123'].map(t=>`<button>${t}</button>`).join('');
 const copy=async(t,b)=>{const o=b.textContent;let m='نُسخ';try{await navigator.clipboard.writeText(t)}catch{m='تعذر النسخ، فحدد النص وانسخه'}b.textContent=m;b.classList.add('ok');setTimeout(()=>{b.textContent=o;b.classList.remove('ok')},1400)};
 $('say').onclick=e=>{const b=e.target.closest('button');if(b&&!b.classList.contains('ok'))copy(b.textContent,b)};
 document.querySelectorAll('.cp').forEach(b=>b.onclick=()=>{if(!b.classList.contains('ok'))copy($(b.dataset.cp).textContent,b)});
